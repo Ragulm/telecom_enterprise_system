@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "crm": {
+      "command": "python",
+      "args": ["-m", "mcp_servers.crm_mcp_server"]
+    },
+    "order": {
+      "command": "python",
+      "args": ["-m", "mcp_servers.order_mcp_server"]
+    },
+    "provision": {
+      "command": "python",
+      "args": ["-m", "mcp_servers.provisioning_mcp_server"]
+    }
+  }
+}
